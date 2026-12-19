@@ -23,7 +23,7 @@
 I'm a Computer Science and Engineering student at **Prasad V Potluri Siddhartha Institute of Technology (PVPSIT)**, passionate about software development, problem-solving and emerging technologies.
 
 - 🎓 B.Tech in Computer Science and Engineering | Expected 2028
-- 📊 CGPA: 9.31/10
+- 📊 CGPA: 9.38/10
 - 💻 Interested in Full-Stack Development, AI and Machine Learning.
 - 🚀 Building practical applications and real-world solutions.
 - 🌱 Currently exploring Generative AI, RAG and Agentic AI.
